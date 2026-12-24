@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Launcher local state / backups
+last-launch.json
+*.bak-safe-launcher
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build output
+build/
+dist/
+*.dmg
+*.zip
